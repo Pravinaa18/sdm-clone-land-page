@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nexora is a modern analytics and workflow platform that helps teams turn scattered data into confident decisions." />
+  <meta name="theme-color" content="#0b1224" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <title>Nexora — Work Smarter with Data That Moves With You</title>
+
+  <!-- Self-hosted font: no external runtime dependency -->
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- =========================================================
+       1. NAVBAR (Flexbox)
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container navbar">
+      <a href="#home" class="brand" aria-label="Nexora Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="11" fill="url(#brandGrad)" />
+            <path d="M11 24.5V11.5L25 24.5V11.5" stroke="white" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="25" cy="11.5" r="2.4" fill="#8CF5E4" />
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6C5CE7" />
+                <stop offset="1" stop-color="#3B82F6" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-name">nexora<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary nav-cta-mobile">Get Started</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary nav-cta">Get Started</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =========================================================
+         2. HERO SECTION (Flexbox + Grid inside the dashboard)
+         ========================================================= -->
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <span class="badge badge-light">
+            <span class="badge-pulse" aria-hidden="true"></span>
+            New: Nexora 3.0 is here
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </span>
+
+          <h1>Work smarter with <span class="text-gradient">data that moves</span> with you.</h1>
+
+          <p class="hero-description">
+            Nexora brings analytics, automation, and team collaboration into one beautifully
+            simple workspace — so your team spends less time chasing numbers and more time
+            growing your business.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              Start Free Trial
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m0 0l-4.5-4.5M15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+            <a href="#features" class="btn btn-outline btn-lg">
+              <span class="play-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M6 4.2l5.5 3.8L6 11.8V4.2z" fill="currentColor" /></svg>
+              </span>
+              Explore Features
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="avatar-stack" aria-hidden="true">
+              <img src="assets/images/avatar-1.jpg" alt="" width="36" height="36" />
+              <img src="assets/images/avatar-2.jpg" alt="" width="36" height="36" />
+              <img src="assets/images/avatar-3.jpg" alt="" width="36" height="36" />
+              <span class="avatar-more">+</span>
+            </div>
+            <p>Trusted by <strong>12,000+</strong> fast-growing teams worldwide</p>
+          </div>
+        </div>
+
+        <!-- Product illustration: a responsive CSS-built dashboard mockup -->
+        <div class="hero-visual reveal" aria-label="Nexora analytics dashboard preview">
+          <div class="dashboard">
+            <div class="dashboard-topbar">
+              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="address-bar">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 7V5a3.5 3.5 0 117 0v2M3.5 7h9v6h-9V7z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" /></svg>
+                app.nexora.io/overview
+              </div>
+              <span class="live-pill"><span></span>Live</span>
+            </div>
+
+            <div class="dashboard-body">
+              <aside class="dash-sidebar" aria-hidden="true">
+                <div class="dash-logo">N</div>
+                <span class="dash-nav-item active">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M3 9.5L10 3l7 6.5V17H3V9.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" /></svg>
+                </span>
+                <span class="dash-nav-item">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M3 15l4.5-5 3.5 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </span>
+                <span class="dash-nav-item">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M11 2.5L4.5 11H10l-1 6.5L15.5 9H10l1-6.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" /></svg>
+                </span>
+                <span class="dash-nav-item">
+                  <svg viewBox="0 0 20 20" fill="none"><rect x="3" y="4" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.6" /><path d="M6.5 9h7M6.5 12h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+                </span>
+                <span class="dash-nav-item dash-avatar"></span>
+              </aside>
+
+              <div class="dash-main">
+                <div class="dash-header">
+                  <div>
+                    <p class="dash-eyebrow">Dashboard</p>
+                    <h2>Overview</h2>
+                  </div>
+                  <span class="dash-date">Last 30 days ▾</span>
+                </div>
+
+                <div class="dash-kpis">
+                  <div class="kpi-card">
+                    <span class="kpi-label">Total Revenue</span>
+                    <strong>$128.4K</strong>
+                    <span class="kpi-delta up">↑ 18.2%</span>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-label">Active Users</span>
+                    <strong>24,891</strong>
+                    <span class="kpi-delta up">↑ 12.5%</span>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-label">Conversion</span>
+                    <strong>6.42%</strong>
+                    <span class="kpi-delta up">↑ 4.1%</span>
+                  </div>
+                </div>
+
+                <div class="dash-chart-card">
+                  <div class="dash-chart-head">
+                    <div>
+                      <p class="dash-eyebrow">Performance</p>
+                      <strong>Growth Analytics</strong>
+                    </div>
+                    <div class="chart-legend"><span class="dot-primary"></span>Revenue <span class="dot-secondary"></span>Users</div>
+                  </div>
+                  <svg class="dash-chart" viewBox="0 0 440 140" preserveAspectRatio="none" role="img" aria-label="Upward trending revenue and user growth chart">
+                    <defs>
+                      <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#6C5CE7" stop-opacity="0.32" />
+                        <stop offset="100%" stop-color="#6C5CE7" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <path d="M0 112H440M0 76H440M0 40H440M0 4H440" stroke="#EEF0F7" stroke-width="1" />
+                    <path d="M0 108 C45 104, 65 86, 110 90 S175 62, 220 66 S290 38, 335 42 S395 18, 440 14 V140 H0 Z" fill="url(#areaFill)" />
+                    <path d="M0 108 C45 104, 65 86, 110 90 S175 62, 220 66 S290 38, 335 42 S395 18, 440 14" stroke="#6C5CE7" stroke-width="3" fill="none" stroke-linecap="round" />
+                    <path d="M0 126 C50 122, 80 112, 120 110 S185 92, 230 88 S295 72, 345 64 S400 50, 440 44" stroke="#12B8A6" stroke-width="2.5" stroke-dasharray="5 5" fill="none" stroke-linecap="round" />
+                    <circle cx="335" cy="42" r="5" fill="#fff" stroke="#6C5CE7" stroke-width="3" />
+                  </svg>
+                  <div class="dash-chart-axis" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+                </div>
+
+                <div class="dash-bottom">
+                  <div class="dash-channel">
+                    <p class="dash-eyebrow">Channels</p>
+                    <div class="channel-row"><span>Organic</span><div class="channel-track"><i style="--w: 82%"></i></div><b>82%</b></div>
+                    <div class="channel-row"><span>Referral</span><div class="channel-track"><i class="teal" style="--w: 58%"></i></div><b>58%</b></div>
+                    <div class="channel-row"><span>Social</span><div class="channel-track"><i class="amber" style="--w: 41%"></i></div><b>41%</b></div>
+                  </div>
+                  <div class="dash-activity">
+                    <p class="dash-eyebrow">Recent Activity</p>
+                    <div class="activity-item"><span class="activity-dot green"></span><span>Report exported</span><small>2m</small></div>
+                    <div class="activity-item"><span class="activity-dot violet"></span><span>Workflow triggered</span><small>14m</small></div>
+                    <div class="activity-item"><span class="activity-dot blue"></span><span>New team member</span><small>1h</small></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating accent cards -->
+          <div class="float-card float-card-top" aria-hidden="true">
+            <span class="float-icon green">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M4 13l4-4 3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </span>
+            <div><strong>+38%</strong><span>Productivity boost</span></div>
+          </div>
+          <div class="float-card float-card-bottom" aria-hidden="true">
+            <span class="float-icon violet">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M10 2.5l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L2.8 7.8l5-.7L10 2.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" /></svg>
+            </span>
+            <div><strong>Automated</strong><span>Weekly report sent</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container logo-strip reveal" aria-label="Trusted companies">
+        <span>POWERING TEAMS AT</span>
+        <div class="logo-items">
+          <span class="partner-logo">◈ <b>Luminary</b></span>
+          <span class="partner-logo">⬡ <b>Northstar</b></span>
+          <span class="partner-logo">✦ <b>Acme Cloud</b></span>
+          <span class="partner-logo">◉ <b>Pulse Labs</b></span>
+          <span class="partner-logo">▲ <b>Vertex</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ABOUT SECTION (Flexbox)
+         ========================================================= -->
+    <section class="section about" id="about">
+      <div class="container about-inner">
+        <div class="about-visual reveal">
+          <div class="about-image-frame">
+            <img src="assets/images/about-team.jpg" alt="Team collaborating around a table with laptops" loading="lazy" width="1200" height="800" />
+          </div>
+          <div class="about-inset-card">
+            <img src="assets/images/hero-preview.jpg" alt="Analytics dashboard displayed on a laptop screen" loading="lazy" width="1400" height="933" />
+            <span>Live insights, anywhere</span>
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-icon" aria-hidden="true">★</span>
+            <div><strong>98%</strong><small>Satisfaction rate</small></div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="eyebrow">About Nexora</span>
+          <h2>Built for teams who refuse to <span class="text-gradient">slow down</span></h2>
+          <p class="lead">
+            We believe great decisions shouldn't wait on spreadsheets. Nexora unifies every
+            data source into a single, intuitive workspace where insights surface automatically
+            and workflows run themselves.
+          </p>
+          <p>
+            From fast-moving startups to global enterprises, our platform removes the friction
+            between asking a question and acting on the answer — giving your people more time
+            for the work that actually moves the needle.
+          </p>
+          <ul class="check-list">
+            <li><span class="check-icon" aria-hidden="true">✓</span> Setup in minutes, no engineering required</li>
+            <li><span class="check-icon" aria-hidden="true">✓</span> Connect 100+ tools with one-click integrations</li>
+            <li><span class="check-icon" aria-hidden="true">✓</span> Real-time collaboration across every department</li>
+          </ul>
+          <a href="#services" class="btn btn-dark">Discover Our Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. FEATURES SECTION (CSS Grid — 6 cards)
+         ========================================================= -->
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Features</span>
+          <h2>Everything you need to <span class="text-gradient">stay ahead</span></h2>
+          <p>Powerful building blocks designed to work together seamlessly, so your team can focus on what matters most.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 17l5-5 4 3.5L21 6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 6h6v6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </span>
+            <h3>Real-Time Analytics</h3>
+            <p>Watch your key metrics update live with interactive dashboards that reveal trends the moment they happen.</p>
+            <a href="#contact" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-icon teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12L13 2z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </span>
+            <h3>Smart Automation</h3>
+            <p>Replace repetitive busywork with visual workflows that trigger the right action at the right time.</p>
+            <a href="#contact" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-icon blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M10 13a5 5 0 007.1 0l2.4-2.4a5 5 0 00-7.1-7.1L11 5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" /><path d="M14 11a5 5 0 00-7.1 0L4.5 13.4a5 5 0 007.1 7.1L13 19" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" /></svg>
+            </span>
+            <h3>Seamless Integrations</h3>
+            <p>Connect CRM, finance, marketing, and support tools in one click — no fragile scripts or manual exports.</p>
+            <a href="#contact" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-icon amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.9" /><path d="M3.5 19.5a5.5 5.5 0 0111 0" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" /><path d="M16.5 5.3a3.2 3.2 0 010 5.4M17 14.2a5 5 0 013.5 5.3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" /></svg>
+            </span>
+            <h3>Team Collaboration</h3>
+            <p>Share annotated reports, assign follow-ups, and keep every stakeholder aligned in one shared space.</p>
+            <a href="#contact" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-icon rose" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5l8 3v5.5c0 5-3.4 9.1-8 10.5-4.6-1.4-8-5.5-8-10.5V5.5l8-3z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" /><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </span>
+            <h3>Enterprise-Grade Security</h3>
+            <p>Protect your data with role-based access, SSO, encrypted storage, and full audit logs by default.</p>
+            <a href="#contact" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-icon violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="2.5" stroke="currentColor" stroke-width="1.9" /><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" /></svg>
+            </span>
+            <h3>Custom Reporting</h3>
+            <p>Build branded, board-ready reports with drag-and-drop blocks and schedule them to any inbox.</p>
+            <a href="#contact" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SERVICES SECTION (CSS Grid + hover animations)
+         ========================================================= -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Services</span>
+          <h2>Expert support at <span class="text-gradient">every stage</span></h2>
+          <p>Whether you're getting started or scaling globally, our specialists help you get maximum value from Nexora.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-number">01</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 19.5h16M6 15.5l4.5-5 3.5 3 5-7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><circle cx="19" cy="6" r="1.6" fill="currentColor" /></svg>
+              </span>
+            </div>
+            <h3>Data Strategy &amp; Onboarding</h3>
+            <p>We map your sources, design a clean data model, and launch your first dashboards in days — not months.</p>
+            <ul class="service-list">
+              <li>Source audit &amp; integration plan</li>
+              <li>Custom KPI framework</li>
+              <li>Guided team onboarding</li>
+            </ul>
+            <a href="#contact" class="text-link">Talk to an expert <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card service-featured reveal">
+            <div class="service-top">
+              <span class="service-number">02</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.8" /></svg>
+              </span>
+            </div>
+            <span class="service-tag">Most Popular</span>
+            <h3>Workflow Automation</h3>
+            <p>Let our consultants design and deploy automated pipelines that eliminate manual handoffs across tools.</p>
+            <ul class="service-list">
+              <li>Cross-app trigger design</li>
+              <li>Alerts &amp; escalation rules</li>
+              <li>Performance optimization</li>
+            </ul>
+            <a href="#contact" class="text-link">Talk to an expert <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-number">03</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-7.5-10.2A4.3 4.3 0 0112 8.2a4.3 4.3 0 017.5 2.6C19.5 16.4 12 21 12 21z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" /><path d="M9.5 12.5h5M12 10v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+              </span>
+            </div>
+            <h3>Dedicated Success &amp; Support</h3>
+            <p>Get a named success manager, priority support, and quarterly reviews to keep your workflows improving.</p>
+            <ul class="service-list">
+              <li>24/7 priority assistance</li>
+              <li>Monthly health check-ins</li>
+              <li>Custom training sessions</li>
+            </ul>
+            <a href="#contact" class="text-link">Talk to an expert <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. STATISTICS SECTION (CSS Grid + count-up on scroll)
+         ========================================================= -->
+    <section class="section stats" id="stats">
+      <div class="stats-overlay" aria-hidden="true"></div>
+      <div class="container">
+        <div class="stats-intro reveal">
+          <span class="eyebrow eyebrow-light">By the numbers</span>
+          <h2>Results that speak for themselves</h2>
+          <p>Real impact measured across thousands of teams using Nexora every day.</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <strong data-count="12000" data-suffix="+">0+</strong>
+            <span>Teams onboarded</span>
+          </div>
+          <div class="stat-item reveal">
+            <strong data-count="98" data-suffix="%">0%</strong>
+            <span>Customer satisfaction</span>
+          </div>
+          <div class="stat-item reveal">
+            <strong data-count="3.2" data-decimals="1" data-suffix="M+">0M+</strong>
+            <span>Automations executed</span>
+          </div>
+          <div class="stat-item reveal">
+            <strong data-count="45" data-suffix="%">0%</strong>
+            <span>Average time saved</span>
+          </div>
+        </div>
+
+        <div class="stats-cta reveal">
+          <a href="#contact" class="btn btn-primary btn-lg">Join 12,000+ Teams Today</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. TESTIMONIALS SECTION (CSS Grid)
+         ========================================================= -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Testimonials</span>
+          <h2>Loved by the people who <span class="text-gradient">run the numbers</span></h2>
+          <p>Don't just take our word for it — here's what real customers say about working with Nexora.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              "Nexora replaced four different tools for us. Our weekly reporting went from a full day
+              of manual work to a single click, and the insights are sharper than ever."
+            </blockquote>
+            <div class="testimonial-author">
+              <img src="assets/images/avatar-1.jpg" alt="Portrait of Sarah Mitchell" loading="lazy" width="48" height="48" />
+              <div><strong>Sarah Mitchell</strong><span>VP of Operations, Luminary</span></div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              "The onboarding team understood our data landscape in a single call. Within two weeks
+              we had automated workflows saving our analysts roughly 15 hours every week."
+            </blockquote>
+            <div class="testimonial-author">
+              <img src="assets/images/avatar-2.jpg" alt="Portrait of Daniel Reyes" loading="lazy" width="48" height="48" />
+              <div><strong>Daniel Reyes</strong><span>Head of Growth, Northstar</span></div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              "Finally, a platform that non-technical teammates actually enjoy using. Everyone from
+              finance to marketing works from the same trusted numbers now."
+            </blockquote>
+            <div class="testimonial-author">
+              <img src="assets/images/avatar-3.jpg" alt="Portrait of Elena Kowalski" loading="lazy" width="48" height="48" />
+              <div><strong>Elena Kowalski</strong><span>Chief of Staff, Pulse Labs</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. CONTACT SECTION (Flexbox form + validation)
+         ========================================================= -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-info reveal">
+          <span class="eyebrow eyebrow-light">Contact Us</span>
+          <h2>Let's build something <span class="text-highlight">remarkable</span></h2>
+          <p>Tell us what your team is working on. Our specialists will reach out within one business day with a tailored walkthrough.</p>
+
+          <ul class="contact-details">
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8" /><path d="M3.5 7l8.5 6 8.5-6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" /></svg></span>
+              <div><small>Email</small><a href="mailto:hello@nexora.io">hello@nexora.io</a></div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5.5 3.5h3l1.5 4-2 1.5a12 12 0 006 6l1.5-2 4 1.5v3a2 2 0 01-2.2 2A16.5 16.5 0 013.5 5.7a2 2 0 012-2.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" /></svg></span>
+              <div><small>Phone</small><a href="tel:+18005550142">+1 (800) 555-0142</a></div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" /><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8" /></svg></span>
+              <div><small>Office</small><span>420 Market Street, San Francisco, CA</span></div>
+            </li>
+          </ul>
+
+          <div class="contact-response"><span aria-hidden="true">⚡</span> Average response time: under 24 hours</div>
+        </div>
+
+        <div class="contact-form-card reveal">
+          <h3>Send us a message</h3>
+          <p class="form-subtitle">All fields marked with * are required.</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" autocomplete="name" aria-describedby="name-error" required />
+              <span class="error-message" id="name-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" autocomplete="email" aria-describedby="email-error" required />
+              <span class="error-message" id="email-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your team and goals..." aria-describedby="message-error" required></textarea>
+              <span class="error-message" id="message-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              Send Message
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m0 0l-4.5-4.5M15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </button>
+
+            <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+              <span class="success-icon" aria-hidden="true">✓</span>
+              <div><strong>Message sent successfully!</strong><span>Thanks for reaching out. Our team will be in touch shortly.</span></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       9. FOOTER (CSS Grid)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand brand-footer" aria-label="Nexora Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="36" height="36" rx="11" fill="url(#brandGradFooter)" />
+                <path d="M11 24.5V11.5L25 24.5V11.5" stroke="white" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="25" cy="11.5" r="2.4" fill="#8CF5E4" />
+                <defs>
+                  <linearGradient id="brandGradFooter" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#6C5CE7" />
+                    <stop offset="1" stop-color="#3B82F6" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand-name">nexora<span class="brand-dot">.</span></span>
+          </a>
+          <p>One intelligent workspace for analytics, automation, and collaboration. Make every decision count.</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Nexora on X">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.2 2H21l-6.2 7.1L22 22h-5.7l-4.5-5.9L6.5 22H3.7l6.6-7.6L2.4 2h5.9l4.1 5.4L18.2 2zm-1 18h1.6L7 3.9H5.3L17.2 20z" /></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Nexora on LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05A4.2 4.2 0 0117.7 8.7c4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4V9z" /></svg>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Nexora on GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 015 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0012 2z" /></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Nexora on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.9" /><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.9" /><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#features">Real-Time Analytics</a></li>
+            <li><a href="#features">Automation</a></li>
+            <li><a href="#features">Integrations</a></li>
+            <li><a href="#features">Custom Reporting</a></li>
+            <li><a href="#services">Enterprise Plans</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <ul>
+            <li><a href="mailto:hello@nexora.io">hello@nexora.io</a></li>
+            <li><a href="tel:+18005550142">+1 (800) 555-0142</a></li>
+            <li><span>420 Market Street</span></li>
+            <li><span>San Francisco, CA 94105</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Nexora Technologies. All rights reserved.</p>
+        <p class="footer-credit">Crafted with HTML5, CSS Flexbox &amp; CSS Grid</p>
+        <a href="#home" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
