@@ -1,5 +1,7 @@
 # Nexora — Responsive SaaS Landing Page
 
+**🔗 Live Demo:** https://pravinaa18.github.io/sdm-clone-land-page/
+
 A complete, production-ready responsive landing page built for the **SDM Technology Full Stack Internship — Week 2**. The page showcases a modern analytics & workflow SaaS product using semantic **HTML5**, **CSS3 Flexbox & Grid**, and **Vanilla JavaScript** — with zero frameworks, zero build tools, and zero external runtime dependencies.
 
 ---
